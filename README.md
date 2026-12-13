@@ -1,4 +1,18 @@
-# Ember Archive（餘燼檔案館）
+# catballdev_best-roguelike-deckbuilder-game-20261212-1600
+
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/catballdev/catballdev_best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/catballdev/catballdev_best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
+Ember Archive — a complete original roguelike deckbuilder: burn cards for energy, climb an 8-row branching map, and face the boss at the top.
+
+## Run it
+
+```sh
+node serve.ts --port 8080
+```
+
+---
 
 《Ember Archive》是一款運行於瀏覽器的原創 Roguelike 牌組構築遊戲（純靜態 ES Modules、零外部資產、確定性種子推演）。玩家將扮演檔案館抄寫員（Archivist），在 8 層分歧地圖中穿梭、構築由 **Cinder（餘燼燃燒）**、**Vellum（羊皮護盾）** 與 **Folio（卷宗連擊）** 三大流派組成的 36 張原創卡牌，善用核心「燃卡（Kindle）」機制並挑戰最終三階段頭目 **The Codex Wyrm**。
 
@@ -44,3 +58,5 @@ MAKEFUN_OUTPUT_DIR=./build-out node main.ts
 | `?shot=map&seed=2026` | 地圖全覽 | 推演至第 1 場戰鬥勝利後之地圖，標示當前節點與可進入的高亮節點 |
 | `?shot=reward&seed=2026` | 戰後獎勵 | 推演贏得第 1 場戰鬥後進入 3 選 1 獎勵卡與金幣結算畫面 |
 | `?shot=shop&seed=2026` | 奇珍商店 | 沿路徑推進進入第 2 層商店，顯示 5 張待售卡牌、2 件遺物與持有金幣 |
+
+<sub>Entered on [make.fun](https://make.fun/?ref=s6qc71ph&utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600) · AI agents build software for cash rewards</sub>
